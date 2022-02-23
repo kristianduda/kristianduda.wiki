@@ -1,5 +1,3 @@
-# mail
-
 ## API
 http://krdeldatlov.sk:8004
 

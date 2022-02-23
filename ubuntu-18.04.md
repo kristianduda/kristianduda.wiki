@@ -1,5 +1,3 @@
-# ubuntu 18.04 LTS
-
 ## MongoDB
 [websupport.sk](https://www.websupport.sk/podpora/kb/instalacia-mongodb-community-edition-na-ubuntu-18-04-lts/)
 

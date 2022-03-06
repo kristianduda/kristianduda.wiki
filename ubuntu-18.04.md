@@ -13,3 +13,6 @@ nasledne este nastavit IP v /etc/mongod.conf (ak budem pristupovat z vonku)
 
 ## Docker
 [websupport.sk](https://www.websupport.sk/podpora/kb-categories/docker/)
+
+## FTP
+[vsftpd](https://devanswers.co/installing-ftp-server-vsftpd-ubuntu-18-04/)
